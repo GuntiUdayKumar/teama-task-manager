@@ -1,0 +1,8 @@
+{
+  "name": "Team Task Manager",
+  "description": "A full-stack SaaS platform for teams to manage projects, tasks, and collaboration with role-based access control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
